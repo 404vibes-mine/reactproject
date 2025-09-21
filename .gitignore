@@ -1,0 +1,33 @@
+# Gradio temp and logs
+gradio_cached_examples/
+gradio/  # if this is a temp folder used in your setup
+*.temp
+*.gradio
+*.log
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+
+gradio-env/
+
+# Virtual environments
+venv/
+.env/
+.env
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebooks checkpoints (if you're using .ipynb)
+.ipynb_checkpoints/
+
+# VS Code settings (optional)
+.vscode/
+
+# Any build or dist directories
+build/
+dist/
+*.egg-info/
